@@ -1,1 +1,1 @@
-Welcome to the ml-study wiki!
+# 머신러닝 스터디 정리
